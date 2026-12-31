@@ -4,7 +4,7 @@
   "location": "Lagos",
   "details": "Theme colours are black and orange, jollof, fried rice, spaghetti and yoruba swallows\n\nreplace background white with black and remove the \"our story\" section",
   "generatedBy": "SiteDrop",
-  "model": null,
-  "regeneratedAt": null,
+  "model": "openai/gpt-oss-120b",
+  "regeneratedAt": "2026-12-31T00:31:56.906Z",
   "maintainEveryDays": 30
 }
