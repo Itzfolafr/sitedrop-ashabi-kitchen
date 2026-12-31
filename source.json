@@ -3,8 +3,10 @@
   "niche": "Nigerian cuisine",
   "location": "Lagos",
   "details": "Theme colours are black and orange, jollof, fried rice, spaghetti and yoruba swallows\n\nreplace background white with black and remove the \"our story\" section",
+  "theme": null,
+  "contact": null,
   "generatedBy": "SiteDrop",
   "model": "openai/gpt-oss-120b",
-  "regeneratedAt": "2026-12-31T00:31:56.906Z",
+  "regeneratedAt": "2026-12-31T09:33:33.694Z",
   "maintainEveryDays": 30
 }
