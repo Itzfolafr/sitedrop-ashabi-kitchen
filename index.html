@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASHABI Kitchen – Nigerian Cuisine in Lagos</title>
+  <meta name="description" content="Experience authentic Nigerian flavors at ASHABI Kitchen in Lagos. Enjoy jollof rice, fried rice, spaghetti, and traditional Yoruba swallows.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🍲%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#ff6600', /* orange */
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-black text-white font-sans antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 bg-black bg-opacity-90 backdrop-blur-sm z-50 border-b border-gray-800">
+    <nav class="container mx-auto flex items-center justify-between p-4">
+      <a href="#" class="text-2xl font-bold text-primary">ASHABI Kitchen</a>
+      <ul class="hidden md:flex space-x-6 text-sm">
+        <li><a href="#home" class="hover:text-primary transition">Home</a></li>
+        <li><a href="#menu" class="hover:text-primary transition">Menu</a></li>
+        <li><a href="#about" class="hover:text-primary transition">About</a></li>
+        <li><a href="#testimonials" class="hover:text-primary transition">Testimonials</a></li>
+        <li><a href="#contact" class="hover:text-primary transition">Contact</a></li>
+      </ul>
+      <button class="md:hidden text-primary focus:outline-none" id="menuBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round"
+          stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div class="md:hidden hidden" id="mobileMenu">
+      <ul class="flex flex-col space-y-2 p-4 bg-black">
+        <li><a href="#home" class="block py-2 hover:text-primary transition">Home</a></li>
+        <li><a href="#menu" class="block py-2 hover:text-primary transition">Menu</a></li>
+        <li><a href="#about" class="block py-2 hover:text-primary transition">About</a></li>
+        <li><a href="#testimonials" class="block py-2 hover:text-primary transition">Testimonials</a></li>
+        <li><a href="#contact" class="block py-2 hover:text-primary transition">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Hero -->
+  <section id="home" class="flex items-center justify-center min-h-screen bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1400&q=80');">
+    <div class="bg-black bg-opacity-70 p-8 rounded-lg text-center max-w-lg mx-4">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4 text-primary">Taste the Heart of Nigeria</h1>
+      <p class="text-lg md:text-xl mb-6">From sizzling jollof to comforting Yoruba swallows, ASHABI Kitchen brings Lagos the flavors you love.</p>
+      <a href="#contact" class="inline-block bg-primary text-black font-semibold px-6 py-3 rounded hover:bg-orange-600 transition">Reserve a Table</a>
+    </div>
+  </section>
+
+  <!-- Menu / Services -->
+  <section id="menu" class="py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-primary">Our Signature Dishes</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Jollof Rice -->
+        <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1589308078050-1a6f2b0c4f5e?auto=format&fit=crop&w=600&q=80" alt="Jollof Rice" class="w-full h-48 object-cover" data-sd-img="photo_1">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2 text-primary flex items-center"><span class="mr-2">🍚</span>Jollof Rice</h3>
+            <p class="text-sm">Rich tomato‑based rice cooked with peppers, onions and a secret blend of spices.</p>
+          </div>
+        </div>
+        <!-- Fried Rice -->
+        <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1598514982545-7b5d0b5f5a71?auto=format&fit=crop&w=600&q=80" alt="Fried Rice" class="w-full h-48 object-cover" data-sd-img="photo_2">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2 text-primary flex items-center"><span class="mr-2">🥢</span>Fried Rice</h3>
+            <p class="text-sm">Fluffy rice tossed with veggies, shrimp, and a hint of soy for a perfect bite.</p>
+          </div>
+        </div>
+        <!-- Spaghetti -->
+        <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80" alt="Spaghetti" class="w-full h-48 object-cover" data-sd-img="photo_3">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2 text-primary flex items-center"><span class="mr-2">🍝</span>Spaghetti</h3>
+            <p class="text-sm">Al dente pasta served with a robust Nigerian‑style tomato sauce and meatballs.</p>
+          </div>
+        </div>
+        <!-- Yoruba Swallows -->
+        <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb30?auto=format&fit=crop&w=600&q=80" alt="Yoruba Swallows" class="w-full h-48 object-cover" data-sd-img="photo_4">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2 text-primary flex items-center"><span class="mr-2">🍽️</span>Yoruba Swallows</h3>
+            <p class="text-sm">Traditional pounded yam, eba, or fufu paired with rich soups and stews.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 bg-gray-900">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6 text-primary">About ASHABI Kitchen</h2>
+      <p class="max-w-2xl mx-auto text-lg leading-relaxed">
+        Founded in the heart of Lagos, ASHABI Kitchen celebrates the vibrant flavors of Nigerian cuisine. Our chefs blend time‑honored recipes with fresh, locally‑sourced ingredients to bring you dishes that feel like home. Whether you're craving the iconic jollof rice or a comforting bowl of swallow with egusi soup, we serve each plate with passion and hospitality.
+      </p>
+    </div>
+  </section>
+
+  <!-- Testimonials / Stats -->
+  <section id="testimonials" class="py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-primary">What Our Guests Say</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Testimonial 1 -->
+        <div class="bg-gray-800 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">"The jollof here is unbeatable! Every bite reminds me of family gatherings."</p>
+          <div class="flex items-center">
+            <span class="text-2xl mr-2">👩‍🦰</span>
+            <div>
+              <p class="font-semibold">Adaeze N.</p>
+              <p class="text-sm text-gray-400">Lagos</p>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="bg-gray-800 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">"I love the swallows with egusi – authentic and comforting. A must‑try!"</p>
+          <div class="flex items-center">
+            <span class="text-2xl mr-2">👨‍🦱</span>
+            <div>
+              <p class="font-semibold">Tunde O.</p>
+              <p class="text-sm text-gray-400">Ikeja</p>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="bg-gray-800 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">"The ambience, the service, and the food – everything is top‑notch."</p>
+          <div class="flex items-center">
+            <span class="text-2xl mr-2">👩‍🦱</span>
+            <div>
+              <p class="font-semibold">Chidinma A.</p>
+              <p class="text-sm text-gray-400">Surulere</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <div class="bg-gray-800 p-6 rounded-lg">
+          <p class="text-4xl font-bold text-primary">5+</p>
+          <p class="mt-2">Years of Service</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg">
+          <p class="text-4xl font-bold text-primary">1K+</p>
+          <p class="mt-2">Happy Guests</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg">
+          <p class="text-4xl font-bold text-primary">20+</p>
+          <p class="mt-2">Signature Dishes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-gray-900">
+    <div class="container mx-auto px-4 max-w-lg">
+      <h2 class="text-3xl font-bold text-center mb-8 text-primary">Get in Touch</h2>
+      <form class="space-y-6">
+        <div>
+          <label for="name" class="block mb-1 font-medium">Name</label>
+          <input type="text" id="name" name="name" required class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:ring-2 focus:ring-primary">
+        </div>
+        <div>
+          <label for="email" class="block mb-1 font-medium">Email</label>
+          <input type="email" id="email" name="email" required class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:ring-2 focus:ring-primary">
+        </div>
+        <div>
+          <label for="message" class="block mb-1 font-medium">Message</label>
+          <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-primary text-black font-semibold py-3 rounded hover:bg-orange-600 transition">Send Message</button>
+      </form>
+      <div class="mt-8 text-center text-sm text-gray-400">
+        <p>📍 23 Opebi Street, Lagos, Nigeria</p>
+        <p>📞 +234 809 123 4567</p>
+        <p>✉️ info@ashabikitchen.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-6 border-t border-gray-800">
+    <div class="container mx-auto text-center text-gray-400 text-sm">
+      <p>&copy; 2026 ASHABI Kitchen. All rights reserved.</p>
+      <p class="mt-2">Designed with ❤️ using Tailwind CSS.</p>
+    </div>
+  </footer>
+
+
+<section id="sd-forms" class="sd-forms" aria-label="Contact and booking">
+  <style>
+    .sd-forms { max-width: 72rem; margin: 0 auto; padding: 3rem 1.25rem; }
+    .sd-forms .sd-fgrid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .sd-forms .sd-card { border: 1px solid rgba(0,0,0,.1); border-radius: 1rem; padding: 1.5rem; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    .sd-forms h2 { margin: 0 0 .25rem; font-size: 1.25rem; line-height: 1.3; }
+    .sd-forms .sd-note { margin: 0 0 1rem; font-size: .9rem; color: #6b7280; }
+    .sd-forms label, .sd-forms input, .sd-forms textarea, .sd-forms button { font: inherit; }
+    .sd-forms input, .sd-forms textarea { display: block; width: 100%; box-sizing: border-box; margin: .5rem 0 .9rem; padding: .65rem .8rem; border: 1px solid #d1d5db; border-radius: .5rem; background: #fff; color: #111827; }
+    .sd-forms textarea { resize: vertical; }
+    .sd-forms button { cursor: pointer; padding: .65rem 1.1rem; border: 0; border-radius: .5rem; background: #7c3aed; color: #fff; font-weight: 600; }
+    .sd-forms .sd-msg { margin-top: .75rem; font-size: .9rem; }
+    .sd-forms .sd-ok { color: #059669; }
+    .sd-forms .sd-err { color: #dc2626; }
+  </style>
+  <div class="sd-fgrid">
+    <div class="sd-card">
+      <h2>Get in touch</h2>
+      <p class="sd-note" data-sd-content="contact_note">We usually reply within a day.</p>
+      <form action="/api/contact" method="post" id="sd-main">
+        <label>Your name
+          <input name="name" required placeholder="Jane Smith">
+        </label>
+        <label>Email (optional)
+          <input name="email" type="email" placeholder="you@email.com">
+        </label>
+        <label>Message
+          <textarea name="message" rows="4" required placeholder="How can we help?"></textarea>
+        </label>
+        <button type="submit">Send message</button>
+        <p class="sd-msg" id="sd-msg-sd-main"></p>
+      </form>
+    </div>
+    <div class="sd-card">
+      <h2>Book a slot</h2>
+      <p class="sd-note" data-sd-content="booking_note">Tell us your preferred date and time.</p>
+      <form action="/api/booking" method="post" id="sd-booking">
+        <label>Your name
+          <input name="name" required placeholder="Jane Smith">
+        </label>
+        <label>Email (optional)
+          <input name="email" type="email" placeholder="you@email.com">
+        </label>
+        <label>Preferred date &amp; time
+          <input name="date" required placeholder="e.g. Tuesday 2–4pm">
+        </label>
+        <label>Notes (optional)
+          <textarea name="notes" rows="2" placeholder="Anything we should know?"></textarea>
+        </label>
+        <button type="submit">Request booking</button>
+        <p class="sd-msg" id="sd-msg-sd-booking"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script id="sd-runtime">
+(function () {
+  function hydrate() {
+    fetch('/api/content', { headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (map) {
+        if (!map) return;
+        Object.keys(map).forEach(function (key) {
+          var els = document.querySelectorAll('[data-sd-content="' + key + '"]');
+          for (var i = 0; i < els.length; i++) els[i].textContent = map[key];
+          var ims = document.querySelectorAll('[data-sd-img="' + key + '"]');
+          for (var j = 0; j < ims.length; j++) ims[j].setAttribute('src', map[key]);
+        });
+      })
+      .catch(function () {});
+  }
+  function wireForms() {
+    var forms = document.querySelectorAll('form[action*="/api/"]');
+    forms.forEach(function (f) {
+      if (f.__sd) return;
+      f.__sd = true;
+      var hp = document.createElement('input');
+      hp.type = 'hidden'; hp.name = 'website'; hp.value = '';
+      f.appendChild(hp);
+      f.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var msg = f.querySelector('.sd-msg') || document.getElementById('sd-msg-' + (f.getAttribute('id') || 'main'));
+        function mark(cls, txt) { if (msg) { msg.textContent = txt; msg.className = 'sd-msg ' + (cls || ''); } }
+        mark('', 'Sending…');
+        fetch(f.getAttribute('action'), { method: 'POST', body: new FormData(f) })
+          .then(function (r) { return r.json(); })
+          .then(function (j) {
+            if (j.ok) { mark('sd-ok', j.message || 'Thanks! We will be in touch soon.'); f.reset(); }
+            else mark('sd-err', j.error || 'Something went wrong. Please try again.');
+          })
+          .catch(function () { mark('sd-err', 'Network error — please try again later.'); });
+      });
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { hydrate(); wireForms(); });
+  } else { hydrate(); wireForms(); }
+})();
+</script>
+</body>
+</html>
